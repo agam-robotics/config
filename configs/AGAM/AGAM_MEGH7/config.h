@@ -71,6 +71,7 @@
 
 #define LED0_PIN             PE4
 #define LED1_PIN             PE3
+#define USB_DETECT_PIN       PE2
 
 #define SPI1_SCK_PIN         PA5
 #define SPI1_SDI_PIN         PA6
